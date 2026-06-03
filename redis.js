@@ -42,6 +42,13 @@ try {
 
     const exists = await client.exists('naam');
     console.log('Exists', exists);
+
+    const expire = await client.expire('naam', 60); // Set key to expire in 60 seconds
+    console.log('Expire', expire);
+
+    const ttl = await client.ttl('naam');
+    console.log('TTL', ttl);
+
 } finally {
     await client.disconnect();
     process.exit(0);

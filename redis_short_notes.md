@@ -84,6 +84,20 @@ client.exists(...keys)
 - Output: Promise<number> (count that exist)
 - Example: await client.exists('name') // 1
 
+client.expire(key, seconds)
+- Purpose: EXPIRE - set a TTL (time to live) on a key in seconds
+- Input: key (string), seconds (integer)
+- Output: Promise<number> (1 if TTL set, 0 if key does not exist)
+- Example: await client.expire('naam', 60) // 1
+- Tip: Use to make keys automatically expire (useful for caches and temporary locks).
+
+client.ttl(key)
+- Purpose: TTL - get remaining time to live for a key in seconds
+- Input: key (string)
+- Output: Promise<number> (remaining seconds, -1 if key exists but has no TTL, -2 if key does not exist)
+- Example: await client.ttl('naam') // e.g. 59
+- Tip: Useful to check expiry status; -1 means persistent key.
+
 client.disconnect()
 - Purpose: close connection cleanly
 - Input: none

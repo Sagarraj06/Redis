@@ -2,5 +2,25 @@
   "dependencies": {
     "dotenv": "^17.4.2",
     "redis": "^6.0.0"
-  }
+  },
+  "name": "redis",
+  "version": "1.0.0",
+  "description": "Redis example project",
+  "main": "redis.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sagarraj06/Redis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Sagarraj06/Redis/issues"
+  },
+  "homepage": "https://github.com/Sagarraj06/Redis#readme"
 }
